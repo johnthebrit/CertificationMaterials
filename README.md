@@ -14,7 +14,7 @@ Getting started learning Azure introduction video - https://youtu.be/V1Hk45XD6Qw
 | Video/Playlist | Artifact |
 |--|--|
 | [AZ-900 Full Course](https://youtube.com/playlist?list=PLlVtbbG169nED0_vMEniWBQjSoxTsBYS3) | [AZ-900 Course Handout](https://github.com/johnthebrit/AZ900CertCourse/blob/main/John%20Savill's%20AZ-900%20Azure%20Fundamentals%20Certification%20Course%20Handout.pdf) |
-| [AZ-900 Study Cram](https://youtu.be/tQp1YkB2Tgs) | [AZ-900 Study Cram Whiteboard](/whiteboards/AZ-900-Whiteboard.png) |
+| [AZ-900 Study Cram (2027 Edition)](https://youtu.be/ukzA54oxToc) | [2027 Whiteboard](/whiteboards/AZ-900-Whiteboard-2027.png) |
 | [AI-900 Study Cram](https://youtu.be/E9aarWMLJw0) | [AI-900 Study Cram Whiteboard](/whiteboards/AI-900-Whiteboard.png) |
 | [DP-900 Study Cram](https://youtu.be/0gtpasITVnk) | [DP-900 Study Cram Whiteboard](/whiteboards/DP-900-v2-whiteboard.png) |
 | [MS-900 Study Cram](https://youtu.be/np9jfnwnO2c) | [MS-900 Study Cram Whiteboard](/whiteboards/MS-900v2.png) |
